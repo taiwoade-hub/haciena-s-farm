@@ -116,7 +116,7 @@ export default function AdminImageDropzone({
           <div className="admin-dropzone-cta">
             <Upload size={14} />
             <span>
-              {isDragging ? "Drop image to upload" : "Drag & drop image here, or click to browse"}
+              {isDragging ? "Drop image to upload" : "Tap to upload or drag & drop photo"}
             </span>
           </div>
           <small>{hint}</small>
